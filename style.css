@@ -1,0 +1,637 @@
+html {
+    scroll-behavior: smooth;
+  }
+  
+
+body{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Segoe ui light';
+}
+
+
+/* Sidebar Toggle Icon */
+.sidebar-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1001;
+    font-size: 30px;
+    color: #000;
+    text-decoration: none;
+}
+
+/* Sidebar Style */
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: -250px; 
+    width: 250px;
+    height: 100vh;
+    background-color: #1D809F;
+    transition: right 0.3s ease-in-out;
+    z-index: 1000;
+    padding-top: 100px;
+}
+
+.sidebar-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+.sidebar-nav ul li {
+    margin: 20px 0;
+}
+
+.sidebar-nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+    transition: color 0.2s;
+}
+
+.sidebar-nav ul li a:hover {
+    color: #ecb807;
+}
+
+.sidebar.active {
+    right: 0;
+}
+
+
+
+/* Header */
+.header{
+    background-image: url(Images/BG-First\ Section.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.header-content{
+    width: 50%;
+    height: 50%;
+}
+
+.header-content h1{
+    margin-bottom: 0px;
+    font-size: 90px;
+    color: #000;
+}
+
+.header-content h3{
+    font-size: 30px;
+    color: #000;
+    margin-bottom: 50px;
+}
+
+.header-content .btn{
+    background-color: #1D809F;
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+    border: none;
+    border-radius: 20px;
+    padding: 20px 40px ;
+}
+
+/* First Section in Body */
+
+.body{
+    background-color: #fff;
+    height: 50vh;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.body-content{
+    width: 50%;
+    height: 70%;
+}
+.body-content h2{
+    font-size: 30px;
+    color: #000;
+    font-weight: 900;
+}
+
+.body-content p{
+    font-size: 20px;
+    color: #000;
+    margin-bottom: 60px;
+}
+
+.body-content p span{
+    font-size: 20px;
+    color: #1D809F;
+    text-decoration: underline;
+}
+
+.body-content .btn{
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+    border: none;
+    border-radius: 20px;
+    padding: 20px 40px ;
+}
+
+
+/* Container */
+
+.container{
+    height: 55vh;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.container-content{
+    background-color: #1d809f;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+.container-content h3{
+    font-size: 30px;
+    color: #ecb807;
+    font-weight: 900;
+    margin-bottom: 0px;
+}
+
+.container-content h2{
+    font-size: 60px;
+    color: #fff;
+    font-weight: 900;
+    margin-top: 0px;
+    margin-bottom: 5px;
+}
+
+.services-content{
+    height: 40vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.item{
+    width: 20%;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.item .icon{
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.item .icon i{
+    font-size: 50px;
+    color: #1d809f;
+}
+
+.item h3{
+    font-size: 25px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.item p{
+    font-size: 20px;
+    font-weight: 500;
+    color: #fff;
+}
+
+
+
+/* Second Section in Body */
+
+.body2{
+    background-image: url(Images/BG-Second\ Section.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    height: 80vh;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.body2 h2{
+    color: #000;
+    font-size: 60px;
+}
+
+.body2 .btn{
+    background-color: #1D809F;
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+    border: none;
+    border-radius: 20px;
+    padding: 20px 40px ;
+}
+
+
+/* Portfolio */
+
+
+
+.portfolio-content{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.portfolio-content h3{
+    font-size: 20px;
+    color: #ecb807;
+    margin-bottom: 0px;
+}
+
+.portfolio-content h2{
+    font-size: 50px;
+    color: #000;
+    margin-top: 0px;
+}
+
+.caption-content{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 85%;
+}
+
+.caption{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cap{
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.cap:hover {
+    transform: scale(0.95); 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.8);
+}
+
+.overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0); 
+    transition: background 0.3s ease;
+    z-index: 1;
+}
+
+.cap h2 {
+    font-size: 20px;
+    color: #fff;
+    text-align: start;
+}
+
+.cap p {
+    font-size: 20px;
+    color: #fff;
+}
+
+.caption-font {
+    text-align: start;
+    margin-left: 50px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+    position: relative;
+    z-index: 2;
+}
+
+.cap:hover .caption-font {
+    transform: scale(0.95); 
+}
+
+.cap:hover .overlay {
+    background: rgba(0, 0, 0, 0.7);
+}
+
+
+.caption1-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.caption1{
+    background-image: url(Images/1\ in\ Third\ Section.jpg);
+    background-size: cover;
+    background-position: center center;
+    height: 400px;
+}
+
+.caption2{
+    background-image: url(Images/2\ in\ Third\ Section.jpg);
+    background-size: cover;
+    background-position: center center;
+    height: 400px;
+
+}
+
+.caption3{
+    background-image: url(Images/3\ in\ Third\ Section.jpg);
+    background-size: cover;
+    background-position: center center;
+    height: 400px;
+
+}
+
+.caption4{
+    background-image: url(Images/4\ in\ Third\ Section.jpg);
+    background-size: cover;
+    background-position: center center;
+    height: 400px;
+
+}
+
+
+/* Third Section in Body */
+
+.body3{
+    background-color: #09c;
+}
+
+.body3-content{
+    background-color: #1d809f;
+    height: 40vh;
+    margin-top: 50px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.body3-content h2{
+    color: #000;
+    font-size: 40px;
+    font-weight: 900;
+    margin-bottom: 50px;
+}
+
+.body3-button .btn1{
+    background-color: #fff;
+    color: #000;
+    text-decoration: none;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    padding: 20px 40px ;
+    margin-right: 20px;
+}
+
+.body3-button .btn2{
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    padding: 20px 40px ;
+}
+
+
+
+/* Map */
+
+.map-content{
+    width: 100%;
+    height: 450px;
+}
+.map-content iframe{
+    width: 100%;
+    height: 100%;
+}
+
+
+/* Footer */
+
+.footer-content{
+    margin-top: 50px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-content span{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #1D809F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-content p{
+    color: #6c757d ;
+    font-size: 20px;
+}
+
+.footer-icon{
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+}
+
+.footer-icon i{
+    color: #fff;
+    font-size: 30px;
+    text-align: center;
+}
+
+
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .header-content {
+        width: 80%;
+    }
+
+    .header-content h1 {
+        font-size: 60px;
+    }
+
+    .header-content h3 {
+        font-size: 20px;
+    }
+
+    .body-content {
+        width: 80%;
+    }
+
+    .body-content h2 {
+        font-size: 24px;
+    }
+
+    .body-content p {
+        font-size: 16px;
+    }
+
+    .container {
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    .services-content {
+        flex-wrap: wrap;
+        gap: 20px;
+        height: auto;
+    }
+
+    .item {
+        width: 45%;
+        height: auto;
+    }
+
+    .item h3,
+    .item p {
+        text-align: center;
+    }
+
+    .body2 h2 {
+        font-size: 40px;
+    }
+
+    .portfolio-content h2 {
+        font-size: 36px;
+    }
+
+    .cap {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .caption-font {
+        margin-left: 20px;
+        margin-bottom: 10px;
+    }
+
+    .body3-content {
+        height: auto;
+        padding: 30px 20px;
+    }
+
+    .body3-content h2 {
+        font-size: 28px;
+    }
+
+    .body3-button {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .body3-button .btn1,
+    .body3-button .btn2 {
+        margin-right: 0;
+    }
+
+    .footer-icon {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 576px) {
+    .header-content h1 {
+        font-size: 40px;
+    }
+
+    .header-content h3 {
+        font-size: 16px;
+    }
+
+    .body-content h2 {
+        font-size: 20px;
+    }
+
+    .body-content p {
+        font-size: 14px;
+    }
+
+    .container-content h2 {
+        font-size: 32px;
+    }
+
+    .container-content h3 {
+        font-size: 24px;
+    }
+
+    .item {
+        width: 100%;
+    }
+
+    .portfolio-content h2 {
+        font-size: 28px;
+    }
+
+    .cap {
+        height: 250px;
+    }
+
+    .caption-font h2,
+    .caption-font p {
+        font-size: 14px;
+    }
+
+    .body3-content h2 {
+        font-size: 24px;
+    }
+
+    .footer-content p {
+        font-size: 16px;
+    }
+
+    .footer-icon span {
+        width: 50px;
+        height: 50px;
+    }
+
+    .footer-icon i {
+        font-size: 20px;
+    }
+}
